@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T22:46:30.7043053Z",
+  "updatedAt": "2026-12-20T22:58:55.4426935Z",
   "alert": {
     "enabled": false,
     "level": "info",
@@ -14,9 +14,9 @@
     "tagline": "",
     "description": "",
     "placeId": 0,
-    "bannerUrl": null,
+    "bannerUrl": "https://raw.githubusercontent.com/nywwz/Mozrah-Hub/HEAD/images/20261220-235341-1405350852-banniere-partenaire.png",
     "backgroundUrl": null,
-    "loadingUrl": null,
+    "loadingUrl": "https://raw.githubusercontent.com/nywwz/Mozrah-Hub/HEAD/images/20261220-235436-images--1-.jpg",
     "gameUrl": null,
     "requireDiscord": true,
     "discordClientId": "1584308506008363140",
