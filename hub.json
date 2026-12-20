@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "game": {
+    "name": "Mozrah",
+    "tagline": "",
+    "description": "",
+    "placeId": 0,
+    "requireDiscord": true
+  },
+  "news": [],
+  "shop": [],
+  "links": []
+}
