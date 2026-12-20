@@ -1,13 +1,21 @@
 {
   "schema": 1,
+  "updatedAt": "2026-12-20T21:16:40.8039488Z",
+  "alert": null,
   "game": {
     "name": "Mozrah",
     "tagline": "",
     "description": "",
     "placeId": 0,
-    "requireDiscord": true
+    "bannerUrl": null,
+    "gameUrl": null,
+    "requireDiscord": true,
+    "discordClientId": "1584308506008363140",
+    "discordGuildId": "1536718292465483858",
+    "discordInvite": "https://discord.gg/qthWPAJxM"
   },
   "news": [],
   "shop": [],
-  "links": []
+  "links": [],
+  "update": null
 }
