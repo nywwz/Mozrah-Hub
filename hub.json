@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T21:26:53.5506309Z",
+  "updatedAt": "2026-12-20T21:28:36.5814624Z",
   "alert": {
     "enabled": false,
     "level": "info",
@@ -37,5 +37,16 @@
   ],
   "shop": [],
   "links": [],
-  "update": null
+  "update": {
+    "version": "0.1.2",
+    "notes": "abc est le meilleur",
+    "installerUrl": "https://github.com/nywwz/Mozrah-Hub/releases/download/v0.1.2/Mozrah-Setup-0.1.0.exe",
+    "sha256": "6a516bbe7256a822a532162f568956272da97df18745cb9fdab140a354d73f84",
+    "size": 70471202,
+    "publishedAt": "2026-12-20T21:28:36.5787809Z",
+    "pageUrl": "https://github.com/nywwz/Mozrah-Hub/releases/tag/v0.1.2",
+    "mandatory": true,
+    "signature": null,
+    "host": "github"
+  }
 }
