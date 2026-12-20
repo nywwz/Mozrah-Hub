@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T21:16:40.8039488Z",
-  "alert": null,
+  "updatedAt": "2026-12-20T21:26:53.5506309Z",
+  "alert": {
+    "enabled": false,
+    "level": "info",
+    "text": "",
+    "link": null,
+    "linkLabel": null,
+    "until": null
+  },
   "game": {
     "name": "Mozrah",
     "tagline": "",
@@ -14,7 +21,20 @@
     "discordGuildId": "1536718292465483858",
     "discordInvite": "https://discord.gg/qthWPAJxM"
   },
-  "news": [],
+  "news": [
+    {
+      "id": "0df97678a0",
+      "kind": "devlog",
+      "version": null,
+      "title": "Nouveau devlog 0.1.2",
+      "body": "abc et kiledrepe sont les meilleurs",
+      "imageUrl": null,
+      "link": null,
+      "linkLabel": null,
+      "date": "2026-12-20T00:00:00+01:00",
+      "pinned": true
+    }
+  ],
   "shop": [],
   "links": [],
   "update": null
