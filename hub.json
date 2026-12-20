@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T22:58:55.4426935Z",
+  "updatedAt": "2026-12-20T23:37:52.4298031Z",
   "alert": {
     "enabled": false,
     "level": "info",
@@ -11,8 +11,8 @@
   },
   "game": {
     "name": "Mozrah",
-    "tagline": "",
-    "description": "",
+    "tagline": "One Piece RP",
+    "description": "//",
     "placeId": 0,
     "bannerUrl": "https://raw.githubusercontent.com/nywwz/Mozrah-Hub/HEAD/images/20261220-235341-1405350852-banniere-partenaire.png",
     "backgroundUrl": null,
