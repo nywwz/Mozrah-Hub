@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T23:37:52.4298031Z",
+  "updatedAt": "2026-12-20T23:40:15.5578171Z",
   "alert": {
     "enabled": false,
     "level": "info",
@@ -17,7 +17,7 @@
     "bannerUrl": "https://raw.githubusercontent.com/nywwz/Mozrah-Hub/HEAD/images/20261220-235341-1405350852-banniere-partenaire.png",
     "backgroundUrl": null,
     "loadingUrl": "https://raw.githubusercontent.com/nywwz/Mozrah-Hub/HEAD/images/20261220-235436-images--1-.jpg",
-    "gameUrl": null,
+    "gameUrl": "https://www.roblox.com/fr/games/start?placeId=140375959666076#game-age-recommendation-details-container",
     "requireDiscord": true,
     "discordClientId": "1584308506008363140",
     "discordGuildId": "1536718292465483858",
