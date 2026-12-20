@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T21:38:05.0000000Z",
+  "updatedAt": "2026-12-20T22:14:38.481578Z",
   "alert": {
     "enabled": false,
     "level": "info",
@@ -15,6 +15,8 @@
     "description": "",
     "placeId": 0,
     "bannerUrl": null,
+    "backgroundUrl": null,
+    "loadingUrl": null,
     "gameUrl": null,
     "requireDiscord": true,
     "discordClientId": "1584308506008363140",
@@ -37,5 +39,16 @@
   ],
   "shop": [],
   "links": [],
-  "update": null
+  "update": {
+    "version": "0.3.8",
+    "notes": null,
+    "installerUrl": "https://github.com/nywwz/Mozrah-Hub/releases/download/v0.3.8/Mozrah-Setup-0.3.8.exe",
+    "sha256": "e0715853b9e42ce3b745def32fc2fddb185a326f255aee6034b6a156540dcc3f",
+    "size": 70751079,
+    "publishedAt": "2026-12-20T22:14:38.4785089Z",
+    "pageUrl": "https://github.com/nywwz/Mozrah-Hub/releases/tag/v0.3.8",
+    "mandatory": true,
+    "signature": null,
+    "host": "github"
+  }
 }
