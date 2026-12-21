@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T23:40:15.5578171Z",
+  "updatedAt": "2026-12-21T16:14:33.3877104Z",
   "alert": {
     "enabled": false,
     "level": "info",
@@ -40,13 +40,13 @@
   "shop": [],
   "links": [],
   "update": {
-    "version": "0.3.9",
+    "version": "0.3.8",
     "notes": null,
-    "installerUrl": "https://github.com/nywwz/Mozrah-Hub/releases/download/v0.3.9/Mozrah-Setup-0.3.9.exe",
-    "sha256": "49da6ff1839ddc686dc8a1a338c394707afc9d4124279a8a5568b2253413adfb",
-    "size": 70760248,
-    "publishedAt": "2026-12-20T22:46:30.7027481Z",
-    "pageUrl": "https://github.com/nywwz/Mozrah-Hub/releases/tag/v0.3.9",
+    "installerUrl": "https://github.com/nywwz/Mozrah-Hub/releases/download/v0.3.8/Mozrah-Setup-0.3.8.exe",
+    "sha256": "ba90808c1409f888032203d683e185211272038811df2e74b885a12bfd1ff2b1",
+    "size": 70945792,
+    "publishedAt": "2026-12-21T16:14:33.3863212Z",
+    "pageUrl": "https://github.com/nywwz/Mozrah-Hub/releases/tag/v0.3.8",
     "mandatory": true,
     "signature": null,
     "host": "github"
